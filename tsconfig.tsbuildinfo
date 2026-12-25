@@ -1,0 +1,1 @@
+{"root":["./indexedDBStore.ts","./localStorageStore.ts","./vite-env.d.ts","./vite.config.ts","./App.tsx","./main.tsx"],"errors":true,"version":"5.8.3"}
